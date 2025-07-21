@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "449642529571",
+    "project_id": "balmy-vehicle-394707",
+    "storage_bucket": "balmy-vehicle-394707.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:449642529571:android:590bba39d793d9d3690296",
+        "android_client_info": {
+          "package_name": "com.example.products"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_ThoiYRt_GkUm8MGV_-IrI09d7kcwIFY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
